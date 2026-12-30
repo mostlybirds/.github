@@ -1,0 +1,31 @@
+name: 🥚 Feature request
+description: You're trying to do something and can't
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![Feature request. Every feature starts as an egg.](https://raw.githubusercontent.com/mostlybirds/.github/main/brand/form-feature.png)
+
+        Give yours a short title above, then tell us what you'd like to hatch.
+
+        Issues are public, so leave out anything private.
+  - type: textarea
+    id: goal
+    attributes:
+      label: 🐣 What are you trying to do?
+      description: Tell us the goal and why it matters to you, rather than the tool or setting you have in mind.
+      placeholder: I want to know when my builds get slower, before anyone complains.
+    validations:
+      required: true
+  - type: input
+    id: today
+    attributes:
+      label: 🪶 How do you do it today?
+      description: A workaround counts, even if it's held together with twigs. So does "I can't".
+      placeholder: I check every Friday
+  - type: upload
+    id: files
+    attributes:
+      label: 📎 Screenshots, sketches or files
+      description: Rough sketches are fine, even chicken scratch. Check for anything private first.

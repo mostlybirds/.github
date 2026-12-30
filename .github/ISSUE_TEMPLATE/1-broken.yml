@@ -1,0 +1,40 @@
+name: 🪹 Something's broken
+description: It doesn't do what it says it does
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![Something's broken. Sorry about that. It fell out of the nest.](https://raw.githubusercontent.com/mostlybirds/.github/main/brand/form-broken.png)
+
+        Give it a short title above, then tell us what broke.
+
+        Issues are public, so leave out passwords, tokens and anything private. For a security problem, [report it privately](https://github.com/mostlybirds/.github/blob/main/.github/SECURITY.md).
+  - type: textarea
+    id: happened
+    attributes:
+      label: 🐦 What happened?
+      description: What you did, what you expected and what you got instead. Paste the whole error if there is one.
+      placeholder: |
+        I ran the Metrics workflow.
+        I expected the page to update.
+        It failed with this error:
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: 🔭 Where can we spot it?
+      description: A link to the page, repo or workflow run.
+      placeholder: https://github.com/...
+  - type: input
+    id: version
+    attributes:
+      label: 🏷️ Which version?
+      description: The version or commit you use, if you know it.
+      placeholder: v1.2.0
+  - type: upload
+    id: files
+    attributes:
+      label: 📎 Screenshots or files
+      description: Check them for anything private first.
