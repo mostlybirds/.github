@@ -1,0 +1,31 @@
+{
+  "organization": "mostlybirds",
+  "rules": [
+    "issues",
+    "license",
+    "code-owners",
+    "owner-approval",
+    "collaborator-prs"
+  ],
+  "exceptions": [
+    {
+      "rule": "approval",
+      "reason": "owner-approval covers it, and lets an admin bypass it for their own PRs"
+    },
+    {
+      "rule": "license",
+      "repo": ".github",
+      "reason": "It holds the brand's artwork, which isn't free to reuse"
+    },
+    {
+      "rule": "license",
+      "repo": "mostlybirds.github.io",
+      "reason": "It holds the brand's website and artwork, which aren't free to reuse"
+    },
+    {
+      "rule": "pinned-actions",
+      "repo": "mostlybirds.github.io",
+      "reason": "GitHub publishes this site with its own workflow, which uses actions by tag"
+    }
+  ]
+}
