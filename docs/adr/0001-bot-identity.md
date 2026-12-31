@@ -19,7 +19,7 @@ Claude Code used Jon's GitHub access, so GitHub saw Jon as the author of its pul
 
 Use a machine account, `mostlybirds-bot`. The bot opens the pull request and assigns Jon once checks pass. Jon approves or requests changes on GitHub. Auto-merge may be turned on only where that approval is required. The assistant never merges directly.
 
-Commits keep Jon's name. Commits and pull requests don't mention the assistant.
+Commits and pull requests don't mention the assistant, because the accounts already show who did what. The bot opens the pull request, so the automation is visible there. Commits carry Jon's name, because he reviews the code and is responsible for it.
 
 ## How to set it up
 
