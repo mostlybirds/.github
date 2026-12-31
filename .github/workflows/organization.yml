@@ -1,0 +1,19 @@
+name: Organization
+
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency: organization
+
+jobs:
+  organization:
+    name: organization
+    permissions:
+      contents: read
+    uses: mostlybirds/pebble/.github/workflows/org.yml@4f2232323c15572d89eb0dfad846e3c70ecdf7be
+    secrets:
+      token: ${{ secrets.ORG_READ_TOKEN }}
