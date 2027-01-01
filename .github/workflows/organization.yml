@@ -14,6 +14,6 @@ jobs:
     name: organization
     permissions:
       contents: read
-    uses: mostlybirds/pebble/.github/workflows/org.yml@4f2232323c15572d89eb0dfad846e3c70ecdf7be
+    uses: mostlybirds/pebble/.github/workflows/org.yml@29d0f6925901a7593e2999aac47a56073e58c7a2 # v1.0.0
     secrets:
       token: ${{ secrets.ORG_READ_TOKEN }}
